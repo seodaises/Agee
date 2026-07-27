@@ -1,0 +1,25 @@
+name: agee
+description: "Âgée — a care companion for the elderly, with the Raha voice layer."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  # Uses Color.withValues() and CardThemeData → requires Flutter 3.27+ / Dart 3.6+.
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2          # lightweight, well-understood state management
+  http: ^1.2.2              # backend API calls (Node/Express)
+  shared_preferences: ^2.3.2 # local session/token persistence
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

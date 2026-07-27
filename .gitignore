@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------------------
+# Frontend — Flutter / Dart
+# ---------------------------------------------------------------------------
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/.idea/
+frontend/*.iml
+
+# ---------------------------------------------------------------------------
+# Backend — Node
+# ---------------------------------------------------------------------------
+backend/node_modules/
+npm-debug.log*
+
+# Real credentials. `npm run db:setup` generates these; only .env.example is
+# tracked. .env.backup is written when setup overwrites an existing .env.
+backend/.env
+backend/.env.backup
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/
